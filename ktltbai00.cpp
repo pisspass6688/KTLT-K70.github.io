@@ -8,7 +8,7 @@ ax^2 + bx + c = 0 (a#0)
 */
 #include<iostream>
 #include<stdio.h>
-#include<cmath>
+#include<math.h>
 
 using namespace std;
 
