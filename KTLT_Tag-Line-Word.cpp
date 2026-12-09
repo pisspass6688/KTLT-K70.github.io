@@ -17,7 +17,7 @@ int main()
 {
     //khai bao bien
     int n[3], donVi[3], mu[3];
-    int N, C, W, L, T;
+    int N, C, T, L, W;
 
     //ten chuong trinh
     printf("Chuong trinh tim Tag, Line, Word cua anh xa truc tiep\n");
