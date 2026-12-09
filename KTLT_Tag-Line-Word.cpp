@@ -22,7 +22,7 @@ int main()
     //ten chuong trinh
     printf("Chuong trinh tim Tag, Line, Word cua anh xa truc tiep\n");
 
-    //bang don vi
+    //bang don vi tang dan
     printf("\nDon vi:\n");
     printf("(1). Bit\n");
     printf("(2). Byte\n");
